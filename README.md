@@ -157,5 +157,6 @@ Serves as the central navigation hub.
 
 - ## 📥 Download File
 
-You can download the Power BI file here:  
+You can download the Power BI file here:   
+👉 [Download PBIX](https://github.com/kaomudiemukhopadhyay/india-general-election-results-analysis-2024/raw/main/Power%20BI%20India%20Elections%20Results%20Data%20Analysis.pbix)
 
